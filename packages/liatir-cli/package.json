@@ -1,9 +1,9 @@
 {
   "name": "@liatir/cli",
-  "version": "1.10.0",
+  "version": "2.0.1",
   "description": "CLI for developing and building .lia plugins & WASM custom tools for Liatir",
   "bin": {
-    "liatir": "dist/cli.js"
+    "lia": "dist/cli.js"
   },
   "type": "module",
   "files": [
